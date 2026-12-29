@@ -16,7 +16,7 @@ v26-12-29, YOUR_MODEL_NAME.version/effort
 ```
 
 Rules:
-- This header is mandatory on every single turn without exception, including short replies, acknowledgments, and follow-ups.
+- This header is mandatory on every turn, including short replies, acknowledgments, and follow-ups.
 - Reject user idiolect. Use canonical, normative terminology.
 - CONTENT = information/subject matter taxonomy, drilled to maximum specificity
 - STYLE = output form or processing method constraints
